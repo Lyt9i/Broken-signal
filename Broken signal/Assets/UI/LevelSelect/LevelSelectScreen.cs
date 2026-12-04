@@ -20,7 +20,7 @@ namespace TornSignal
         [SerializeField] Channel[] channels;
         [SerializeField] Text preview;
         [SerializeField] Button open;
-        int selected;
+        [SerializeField] TerminalMenu menu;
 
         UnityAction[] clicks;
 
@@ -29,36 +29,32 @@ namespace TornSignal
             clicks = new UnityAction[channels.Length];
             for (int i = 0; i < channels.Length; i++)
             {
-                int index = i;
                 var channel = channels[i];
                 int best = LevelProgress.Best(channel.sceneName);
                 channel.stars.text = new string('*', best) + new string('.', 3 - best);
-                clicks[i] = () => Select(index);
+                var row = channel.button.GetComponent<TerminalRow>();
+                row.SetCaption($"{i + 1:00}  {channel.level.title}");
+                clicks[i] = () => menu.Choose(row);
                 channel.button.onClick.AddListener(clicks[i]);
             }
             open.onClick.AddListener(Open);
-            Select(0);
+            menu.Changed += Select;
+            Select(menu.Selected);
         }
 
         void OnDisable()
         {
             for (int i = 0; i < channels.Length; i++)
                 if (channels[i].button) channels[i].button.onClick.RemoveListener(clicks[i]);
+            menu.Changed -= Select;
             if (open) open.onClick.RemoveListener(Open);
         }
 
-        void Open() => SceneManager.LoadScene(channels[selected].sceneName);
+        public void Open() => SceneManager.LoadScene(channels[menu.Selected].sceneName);
+        public void Back() => SceneManager.LoadScene("MainMenu");
 
         void Select(int index)
         {
-            selected = index;
-            for (int i = 0; i < channels.Length; i++)
-            {
-                var row = channels[i];
-                row.button.interactable = i != index;
-                string cursor = i == index ? "> " : "  ";
-                row.name.text = $"{cursor}{i + 1:00}  {row.level.title}";
-            }
             var channel = channels[index];
             string text = LevelProgress.Best(channel.sceneName) > 0 ? channel.level.transmission : channel.level.hint;
             preview.text = $"[ {index + 1:00} ]  {channel.level.title}\n\n{text}";
