@@ -16,10 +16,21 @@ namespace TornSignal
         [SerializeField] GameObject selectionFrame;
         [SerializeField] GameObject traceLeft, traceRight, traceUp, traceDown;
 
+        [SerializeField] GameObject traceUpperLeft, traceUpperRight, traceLowerLeft, traceLowerRight;
+
         public void Select(bool selected) => selectionFrame.SetActive(selected);
 
         public void MarkTrace(Vector2Int direction)
         {
+            if (direction.x != 0 && direction.y != 0)
+            {
+                var diagonal = direction.y < 0
+                    ? (direction.x < 0 ? traceUpperLeft : traceUpperRight)
+                    : (direction.x < 0 ? traceLowerLeft : traceLowerRight);
+                diagonal.SetActive(true);
+                return;
+            }
+
             if (direction.x < 0) traceLeft.SetActive(true);
             if (direction.x > 0) traceRight.SetActive(true);
             if (direction.y < 0) traceUp.SetActive(true);
@@ -32,11 +43,15 @@ namespace TornSignal
             traceRight.SetActive(false);
             traceUp.SetActive(false);
             traceDown.SetActive(false);
+            traceUpperLeft.SetActive(false);
+            traceUpperRight.SetActive(false);
+            traceLowerLeft.SetActive(false);
+            traceLowerRight.SetActive(false);
         }
 
         public Button Button => button;
 
-        public void Show(char symbol, bool current = false, bool visited = false, bool lit = false)
+        public void Show(char symbol, bool current = false, bool visited = false, bool lit = false, bool flipped = false)
         {
             if (!glyph) return;
             string text;
@@ -47,7 +62,12 @@ namespace TornSignal
                 case 'o': text = lit ? received : receiver; color = lit ? signalColor : receiverColor; break;
                 case '/': text = mirror; color = current ? signalColor : mirrorColor; break;
                 case '\\':
-                case '+': text = symbol.ToString(); color = current ? signalColor : mirrorColor; break;
+                case '+':
+                case ')':
+                case '1': text = symbol.ToString(); color = current ? signalColor : mirrorColor; break;
+                case 'X': text = "X"; color = lit ? signalColor : receiverColor; break;
+                case '(': text = "("; color = lit ? signalColor : mirrorColor; break;
+                case '!': text = flipped ? @"!\" : "!/"; color = current ? signalColor : mirrorColor; break;
                 case '#': text = "#"; color = receiverColor; break;
                 default:
                     text = current ? pulse : visited ? trace : empty;

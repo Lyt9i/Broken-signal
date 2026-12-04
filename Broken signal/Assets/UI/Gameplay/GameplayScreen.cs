@@ -13,7 +13,15 @@ namespace TornSignal
         [SerializeField] LevelDefinition level;
         [Header("Экран")]
         [SerializeField] Text title, counter, message, result, actionLabel;
-        [SerializeField] Button mirror, backslash, splitter, erase, launch;
+        [System.Serializable]
+        sealed class ToolButton
+        {
+            public string symbol;
+            public Button button;
+        }
+
+        [SerializeField] ToolButton[] tools;
+        [SerializeField] Button erase, launch;
         [SerializeField] Button nextLevel;
         [SerializeField] string nextScene;
         [Tooltip("Клетки по строкам, слева направо, сверху вниз.")]
@@ -35,17 +43,15 @@ namespace TornSignal
         string startCaption;
         bool running;
 
-        UnityAction[] cellClicks;
+        UnityAction[] cellClicks, toolClicks;
 
         void OnEnable()
         {
             if (!Application.IsPlaying(gameObject)) return;
-            session ??= new LevelSession(level.rows, level.tools);
+            session ??= new LevelSession(level.rows, level.tools, level.requireChargedLens);
             selected = -1;
             ClearTrace();
-            backslash.gameObject.SetActive(level.tools.Contains("\\"));
-            splitter.gameObject.SetActive(level.tools.Contains("+"));
-            mirror.gameObject.SetActive(level.tools.Contains("/"));
+            UpdateToolVisibility();
             running = false;
             launch.interactable = true;
             cellClicks = new UnityAction[cells.Length];
@@ -59,9 +65,13 @@ namespace TornSignal
                 cells[i].Button.onClick.AddListener(cellClicks[i]);
                 cells[i].Button.interactable = session.Editable(i % Size, i / Size);
             }
-            mirror.onClick.AddListener(PlaceMirror);
-            backslash.onClick.AddListener(PlaceBackslash);
-            splitter.onClick.AddListener(PlaceSplitter);
+            toolClicks = new UnityAction[tools.Length];
+            for (int i = 0; i < tools.Length; i++)
+            {
+                char symbol = tools[i].symbol[0];
+                toolClicks[i] = () => Put(symbol);
+                tools[i].button.onClick.AddListener(toolClicks[i]);
+            }
             erase.onClick.AddListener(Erase);
             launch.onClick.AddListener(Launch);
             BindKeyboard(Keyboard.current);
@@ -81,6 +91,7 @@ namespace TornSignal
             }
 #if UNITY_EDITOR
             if (!level || cells == null) return;
+            UpdateToolVisibility();
             if (title) title.text = level.title;
             if (message) message.text = level.hint;
             if (counter) counter.text = CountText(0);
@@ -101,17 +112,24 @@ namespace TornSignal
             StopAllCoroutines();
             for (int i = 0; i < cellClicks.Length; i++)
                 if (cells[i]) cells[i].Button.onClick.RemoveListener(cellClicks[i]);
-            mirror.onClick.RemoveListener(PlaceMirror);
-            backslash.onClick.RemoveListener(PlaceBackslash);
-            splitter.onClick.RemoveListener(PlaceSplitter);
+            for (int i = 0; i < tools.Length; i++)
+                if (tools[i].button) tools[i].button.onClick.RemoveListener(toolClicks[i]);
             erase.onClick.RemoveListener(Erase);
             launch.onClick.RemoveListener(Launch);
             cellClicks = null;
         }
 
-        void PlaceMirror() => Put('/');
-        void PlaceBackslash() => Put('\\');
-        void PlaceSplitter() => Put('+');
+        void UpdateToolVisibility()
+        {
+            if (tools == null) return;
+            foreach (var tool in tools)
+            {
+                if (!tool.button) continue;
+                bool available = level.tools.Contains(tool.symbol);
+                if (tool.button.gameObject.activeSelf != available) tool.button.gameObject.SetActive(available);
+            }
+        }
+
         void Erase() => Put('.');
         public void OpenChannels() => SceneManager.LoadScene("LevelSelect");
         public void OpenNextLevel()
@@ -119,7 +137,18 @@ namespace TornSignal
             if (!running && signal?.State == SignalState.Received && !string.IsNullOrEmpty(nextScene))
                 SceneManager.LoadScene(nextScene);
         }
-        void Launch() => StartCoroutine(Transmit());
+        void Launch()
+        {
+            if (running) return;
+            if (session.Ports == 1)
+            {
+                ClearTrace();
+                message.text = "Для запуска нужен второй порт 1.";
+                Refresh();
+                return;
+            }
+            StartCoroutine(Transmit());
+        }
 
         string CountText(int used) => counterTemplate.Replace("{used}", used.ToString())
             .Replace("{target}", level.targetSymbols.ToString());
@@ -148,7 +177,14 @@ namespace TornSignal
 
         void Put(char symbol)
         {
-            if (running || selected < 0 || !session.Place(selected % Size, selected / Size, symbol)) return;
+            if (running || selected < 0) return;
+            int x = selected % Size, y = selected / Size;
+            if (symbol == '1' && session.Ports == 2 && session.At(x, y) != '1' && level.tools.Contains("1"))
+            {
+                message.text = "На поле уже есть два порта.";
+                return;
+            }
+            if (!session.Place(x, y, symbol)) return;
             ClearTrace();
             message.text = ready;
             Refresh();
@@ -201,7 +237,8 @@ namespace TornSignal
         void Refresh()
         {
             bool canPlace = !running && selected >= 0;
-            mirror.interactable = backslash.interactable = splitter.interactable = erase.interactable = canPlace;
+            erase.interactable = canPlace;
+            foreach (var tool in tools) tool.button.interactable = canPlace;
             if (nextLevel) nextLevel.gameObject.SetActive(!running && signal?.State == SignalState.Received);
             counter.text = CountText(session.Used);
             actionLabel.text = running ? transmitting : signal == null ? startCaption : repeat;
@@ -210,7 +247,8 @@ namespace TornSignal
                 int x = i % Size, y = i / Size;
                 bool current = running && signal.IsHead(x, y);
                 cells[i].Select(i == selected);
-                cells[i].Show(session.At(x, y), current, trail[x,y], signal?.State == SignalState.Received);
+                cells[i].Show(session.At(x, y), current, trail[x, y], signal?.IsLit(x, y) == true,
+                    signal?.IsFlipped(x, y) == true);
             }
         }
     }

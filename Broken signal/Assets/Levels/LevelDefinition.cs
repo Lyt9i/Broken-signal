@@ -10,7 +10,8 @@ namespace TornSignal
         [TextArea] public string transmission;
         [Min(0)] public int targetSymbols = 1;
         public string tools = "/";
-        [Tooltip("8 строк по 8 клеток. > источник, o приёмник, . пустая клетка, / и \\ зеркала, # стена, + разветвитель.")]
+        public bool requireChargedLens;
+        [Tooltip("8 строк по 8 клеток. > источник, o приёмник, . пустая клетка, / и \\ зеркала, # стена, + разветвитель, ) рассеивающая линза, ( собирающая линза, 1 порт, ! переключаемое зеркало, X двойной приёмник.")]
         public string[] rows = new string[SignalSimulation.Size];
     }
 }

@@ -21,6 +21,7 @@ namespace TornSignal
         [SerializeField] Text preview;
         [SerializeField] Button open;
         [SerializeField] TerminalMenu menu;
+        [SerializeField] ScrollRect scroll;
 
         UnityAction[] clicks;
 
@@ -56,8 +57,20 @@ namespace TornSignal
         void Select(int index)
         {
             var channel = channels[index];
+            Reveal((RectTransform)channel.button.transform);
             string text = LevelProgress.Best(channel.sceneName) > 0 ? channel.level.transmission : channel.level.hint;
             preview.text = $"[ {index + 1:00} ]  {channel.level.title}\n\n{text}";
+        }
+        void Reveal(RectTransform row)
+        {
+            Canvas.ForceUpdateCanvases();
+            var view = scroll.viewport;
+            var bounds = RectTransformUtility.CalculateRelativeRectTransformBounds(view, row);
+            float offset = bounds.max.y > view.rect.yMax ? view.rect.yMax - bounds.max.y :
+                bounds.min.y < view.rect.yMin ? view.rect.yMin - bounds.min.y : 0f;
+            if (offset == 0f) return;
+            scroll.StopMovement();
+            scroll.content.anchoredPosition += new Vector2(0, offset);
         }
     }
 }
