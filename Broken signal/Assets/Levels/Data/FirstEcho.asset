@@ -15,6 +15,16 @@ MonoBehaviour:
   title: Первый отклик
   hint: Выберите клетку. Введите / или нажмите кнопку зеркала.
   transmission: Я вас слышу. Теперь нас двое.
+  pages:
+  - sender: SYSTEM
+    meta: 14.08.2164
+    body: "\u0410\u0432\u0430\u0440\u0438\u0439\u043D\u043E\u0435 \u043F\u0438\u0442\u0430\u043D\u0438\u0435.\n\u0417\u0430\u043F\u0443\u0449\u0435\u043D \u0440\u0435\u0437\u0435\u0440\u0432\u043D\u044B\u0439 \u043E\u043F\u0435\u0440\u0430\u0442\u043E\u0440.\n\n\u041F\u0440\u043E\u0432\u0435\u0440\u043A\u0430 \u043C\u0435\u0441\u0442\u043D\u043E\u0439 \u043B\u0438\u043D\u0438\u0438... \u041E\u041A\n\n\u0421 \u0432\u043E\u0437\u0432\u0440\u0430\u0449\u0435\u043D\u0438\u0435\u043C.\n\n> ..   ."
+    color: {r: 0.57254905, g: 1, b: 0.75686276, a: 1}
+    seconds: 0.021
+    autoDelay: 0
+    interference: 0
+    counter: 0
+    knock: 3
   targetSymbols: 1
   tools: /
   rows:

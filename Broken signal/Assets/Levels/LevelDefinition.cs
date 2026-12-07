@@ -7,7 +7,8 @@ namespace TornSignal
     {
         [InspectorName("Название")] public string title;
         [TextArea, InspectorName("Подсказка")] public string hint;
-        [TextArea, InspectorName("Текст успешной передачи")] public string transmission;
+        [TextArea, InspectorName("Краткий текст после победы")] public string transmission;
+        [Header("Сюжетная передача")] public TransmissionPage[] pages;
         [Min(0), InspectorName("Эталон для 3 звёзд")] public int targetSymbols = 1;
         [InspectorName("Доступные символы")] public string tools = "/";
         [InspectorName("Требуется заряженная линза")] public bool requireChargedLens;

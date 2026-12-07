@@ -25,7 +25,9 @@ namespace TornSignal
         [SerializeField] Button nextLevel;
         [SerializeField] Text nextLabel;
         [SerializeField] string channelsCaption = "Каналы >";
+        [SerializeField] TransmissionPanel panel;
         string nextScene;
+        bool Reading => panel && panel.gameObject.activeSelf;
         [Tooltip("Клетки по строкам, слева направо, сверху вниз.")]
         [SerializeField] BoardCell[] cells;
         [Header("Состояния передачи")]
@@ -159,7 +161,7 @@ namespace TornSignal
         }
         void Launch()
         {
-            if (running) return;
+            if (running || Reading) return;
             if (session.Ports == 1)
             {
                 ClearTrace();
@@ -187,13 +189,14 @@ namespace TornSignal
 
         void OnTextInput(char symbol)
         {
+            if (Reading) return;
             if (level.tools.IndexOf(symbol) >= 0) Put(symbol);
             else if (!running && "/\\+()1!".IndexOf(symbol) >= 0) LevelMusic.Sound(AudioCue.Error);
         }
 
         void SelectCell(int index)
         {
-            if (running || !session.Editable(index % Size, index / Size)) return;
+            if (running || Reading || !session.Editable(index % Size, index / Size)) return;
             LevelMusic.Sound(AudioCue.Cell);
             selected = index;
             Refresh();
@@ -201,7 +204,7 @@ namespace TornSignal
 
         void Put(char symbol)
         {
-            if (running) return;
+            if (running || Reading) return;
             if (selected < 0)
             {
                 LevelMusic.Sound(AudioCue.Error);
@@ -266,6 +269,11 @@ namespace TornSignal
                 LevelProgress.Record(gameObject.scene.name, stars);
                 result.text = new string('*', stars) + new string('.', 3 - stars) + "   " + connected;
                 message.text = level.transmission;
+                if (panel && level.pages?.Length > 0)
+                {
+                    yield return new WaitForSecondsRealtime(.65f);
+                    panel.Show(level.pages, stars, this);
+                }
             }
             else
             {
