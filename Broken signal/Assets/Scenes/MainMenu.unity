@@ -412,12 +412,12 @@ MonoBehaviour:
   m_OnValueChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_CaretColor: {r: 0.19607843, g: 0.19607843, b: 0.19607843, a: 1}
-  m_CustomCaretColor: 0
+  m_CaretColor: {r: 0.57254905, g: 1, b: 0.75686276, a: 1}
+  m_CustomCaretColor: 1
   m_SelectionColor: {r: 0.65882355, g: 0.80784315, b: 1, a: 0.7529412}
   m_Text: 
   m_CaretBlinkRate: 0.85
-  m_CaretWidth: 1
+  m_CaretWidth: 2
   m_ReadOnly: 0
   m_ShouldActivateOnSelect: 1
 --- !u!1 &191840212
@@ -878,164 +878,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 410186768}
   m_CullTransparentMesh: 1
---- !u!1 &426649031
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 426649032}
-  - component: {fileID: 426649034}
-  - component: {fileID: 426649033}
-  m_Layer: 0
-  m_Name: "\u041F\u0440\u0438\u0451\u043C"
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &426649032
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 426649031}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1249604997}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 308, y: -5}
-  m_SizeDelta: {x: 44, y: 39}
-  m_Pivot: {x: 0, y: 1}
---- !u!114 &426649033
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 426649031}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Text
-  m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 0.7647059, b: 0.4117647, a: 1}
-  m_RaycastTarget: 0
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_FontData:
-    m_Font: {fileID: 12800000, guid: b3c1815a0dc145d29e33bda9385cb37c, type: 3}
-    m_FontSize: 16
-    m_FontStyle: 0
-    m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 40
-    m_Alignment: 3
-    m_AlignByGeometry: 0
-    m_RichText: 1
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 0
-    m_LineSpacing: 1
-  m_Text: '[ ]'
---- !u!222 &426649034
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 426649031}
-  m_CullTransparentMesh: 1
---- !u!1 &456038778
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 456038779}
-  - component: {fileID: 456038781}
-  - component: {fileID: 456038780}
-  m_Layer: 0
-  m_Name: "\u0417\u0430\u0433\u043E\u043B\u043E\u0432\u043E\u043A"
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &456038779
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 456038778}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1249604997}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 14, y: -5}
-  m_SizeDelta: {x: 280, y: 39}
-  m_Pivot: {x: 0, y: 1}
---- !u!114 &456038780
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 456038778}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Text
-  m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 0.9019608, b: 0.73333335, a: 1}
-  m_RaycastTarget: 0
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_FontData:
-    m_Font: {fileID: 12800000, guid: b3c1815a0dc145d29e33bda9385cb37c, type: 3}
-    m_FontSize: 16
-    m_FontStyle: 0
-    m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 40
-    m_Alignment: 3
-    m_AlignByGeometry: 0
-    m_RichText: 1
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 0
-    m_LineSpacing: 1
-  m_Text: "\u0412\u0445\u043E\u0434\u044F\u0449\u0430\u044F \u043F\u0435\u0440\u0435\u0434\u0430\u0447\u0430"
---- !u!222 &456038781
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 456038778}
-  m_CullTransparentMesh: 1
 --- !u!1 &482922982
 GameObject:
   m_ObjectHideFlags: 0
@@ -1185,7 +1027,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 22, y: -517}
+  m_AnchoredPosition: {x: 22, y: -379}
   m_SizeDelta: {x: 356, y: 52}
   m_Pivot: {x: 0, y: 1}
 --- !u!1 &566923531
@@ -1346,85 +1188,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 720279170}
   m_CullTransparentMesh: 1
---- !u!1 &727611409
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 727611410}
-  - component: {fileID: 727611412}
-  - component: {fileID: 727611411}
-  m_Layer: 0
-  m_Name: "\u0421\u0442\u0430\u0442\u0443\u0441"
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &727611410
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 727611409}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1249604997}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 14, y: -190}
-  m_SizeDelta: {x: 330, y: 25}
-  m_Pivot: {x: 0, y: 1}
---- !u!114 &727611411
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 727611409}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Text
-  m_Material: {fileID: 0}
-  m_Color: {r: 0.69411767, g: 0.6039216, b: 0.6745098, a: 1}
-  m_RaycastTarget: 0
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_FontData:
-    m_Font: {fileID: 12800000, guid: b3c1815a0dc145d29e33bda9385cb37c, type: 3}
-    m_FontSize: 13
-    m_FontStyle: 0
-    m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 40
-    m_Alignment: 3
-    m_AlignByGeometry: 0
-    m_RichText: 1
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 0
-    m_LineSpacing: 1
-  m_Text: "\u0421\u0438\u0433\u043D\u0430\u043B \u043F\u0440\u0435\u0440\u044B\u0432\u0430\u0435\u0442\u0441\u044F_"
---- !u!222 &727611412
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 727611409}
-  m_CullTransparentMesh: 1
 --- !u!1 &748197226
 GameObject:
   m_ObjectHideFlags: 0
@@ -1434,6 +1197,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 748197227}
+  - component: {fileID: 748197228}
   m_Layer: 0
   m_Name: "\u041F\u0430\u043D\u0435\u043B\u044C \u043A\u043E\u043D\u0441\u043E\u043B\u0438"
   m_TagString: Untagged
@@ -1467,6 +1231,103 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 400, y: 710}
   m_Pivot: {x: 0, y: 1}
+--- !u!82 &748197228
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 748197226}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 0
+  m_Volume: 0.55
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &762086834
 GameObject:
   m_ObjectHideFlags: 0
@@ -1545,85 +1406,6 @@ CanvasRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 762086834}
-  m_CullTransparentMesh: 1
---- !u!1 &786430816
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 786430817}
-  - component: {fileID: 786430819}
-  - component: {fileID: 786430818}
-  m_Layer: 0
-  m_Name: "\u041E\u0441\u0446\u0438\u043B\u043B\u043E\u0433\u0440\u0430\u043C\u043C\u0430"
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &786430817
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 786430816}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1249604997}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 12, y: -52}
-  m_SizeDelta: {x: 333, y: 86}
-  m_Pivot: {x: 0, y: 1}
---- !u!114 &786430818
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 786430816}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Text
-  m_Material: {fileID: 0}
-  m_Color: {r: 0.57254905, g: 1, b: 0.75686276, a: 1}
-  m_RaycastTarget: 0
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_FontData:
-    m_Font: {fileID: 12800000, guid: b3c1815a0dc145d29e33bda9385cb37c, type: 3}
-    m_FontSize: 14
-    m_FontStyle: 0
-    m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 40
-    m_Alignment: 3
-    m_AlignByGeometry: 0
-    m_RichText: 1
-    m_HorizontalOverflow: 1
-    m_VerticalOverflow: 0
-    m_LineSpacing: 0.88
-  m_Text: "          /\\\n         /  \\             /\\\n    /\\  /    \\           /  \\    /\\\n___/  \\/      \\__  . ___/    \\__/  \\_"
---- !u!222 &786430819
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 786430816}
   m_CullTransparentMesh: 1
 --- !u!1 &834640217
 GameObject:
@@ -1774,7 +1556,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 22, y: -637}
+  m_AnchoredPosition: {x: 22, y: -523}
   m_SizeDelta: {x: 356, y: 52}
   m_Pivot: {x: 0, y: 1}
 --- !u!1 &889614019
@@ -1836,18 +1618,18 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: b3c1815a0dc145d29e33bda9385cb37c, type: 3}
-    m_FontSize: 15
+    m_FontSize: 14
     m_FontStyle: 0
-    m_BestFit: 0
+    m_BestFit: 1
     m_MinSize: 10
-    m_MaxSize: 40
+    m_MaxSize: 14
     m_Alignment: 3
     m_AlignByGeometry: 0
     m_RichText: 1
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: "@>  \u0422\u0415\u0420\u041C\u0418\u041D\u0410\u041B"
+  m_Text: ORION-7 /
 --- !u!222 &889614022
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -2243,7 +2025,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: 
+  m_Text: "ORION OS v.4.17\n\u0412\u0432\u0435\u0434\u0438\u0442\u0435 help \u0434\u043B\u044F \u0441\u043F\u0438\u0441\u043A\u0430 \u043A\u043E\u043C\u0430\u043D\u0434."
 --- !u!1 &1130044877
 GameObject:
   m_ObjectHideFlags: 0
@@ -2357,7 +2139,6 @@ RectTransform:
   - {fileID: 2004376366}
   - {fileID: 410186769}
   - {fileID: 1884989378}
-  - {fileID: 1249604997}
   - {fileID: 1402047414}
   - {fileID: 482922987}
   - {fileID: 1751724109}
@@ -2441,6 +2222,186 @@ MonoBehaviour:
   history: {fileID: 1129802952}
   historyScroll: {fileID: 720279171}
   unknownCommand: "\u041D\u0435\u0438\u0437\u0432\u0435\u0441\u0442\u043D\u0430\u044F \u043A\u043E\u043C\u0430\u043D\u0434\u0430"
+  archive:
+    channels:
+    - {fileID: 11400000, guid: 96dc7524d27e45b484a8cdfa803512e6, type: 2}
+    - {fileID: 11400000, guid: 7ad88d892bc8741459d05572e86e2c25, type: 2}
+    - {fileID: 11400000, guid: eaff5f217dbbb5f408edd686281d1c6a, type: 2}
+    - {fileID: 11400000, guid: c2134ef205ffbc04eacbcb50b3239b5c, type: 2}
+    - {fileID: 11400000, guid: 740c758a5458ee34eb33738f7baa0140, type: 2}
+    - {fileID: 11400000, guid: 07b33d462cfdde545911a96dd03e4d98, type: 2}
+    - {fileID: 11400000, guid: 0128e404b5e9d9d4d86975e39d521e4e, type: 2}
+    - {fileID: 11400000, guid: f682b6e057bca314e9230035b18660fa, type: 2}
+    - {fileID: 11400000, guid: 6ba42cf0e3a31354fbeaed7dc2057376, type: 2}
+    - {fileID: 11400000, guid: 98f43a8785a33cf4cbebea8a2277b8ad, type: 2}
+    - {fileID: 11400000, guid: 21dc64af09c9fc84097963f0b045d4df, type: 2}
+    - {fileID: 11400000, guid: 342dd6aa9d2b6c34da357cabd146530b, type: 2}
+    - {fileID: 11400000, guid: ce6a4737bdccb7849bc9c2f3d61df7ed, type: 2}
+    entries:
+    - command: help
+      requiredLevel: 0
+      response: "status   \u0421\u043E\u0441\u0442\u043E\u044F\u043D\u0438\u0435 \u0441\u0442\u0430\u043D\u0446\u0438\u0438\nwhoami   \u0414\u0430\u043D\u043D\u044B\u0435 \u043E\u043F\u0435\u0440\u0430\u0442\u043E\u0440\u0430\ndate     \u0414\u0430\u0442\u0430 \u0441\u0442\u0430\u043D\u0446\u0438\u0438\nalice    \u041F\u0440\u043E\u0432\u0435\u0440\u0438\u0442\u044C \u0441\u0432\u044F\u0437\u044C\narchive  \u0410\u0440\u0445\u0438\u0432 \u043F\u0435\u0440\u0435\u0434\u0430\u0447\nread 3   \u041F\u0440\u043E\u0447\u0438\u0442\u0430\u0442\u044C \u043A\u0430\u043D\u0430\u043B 03\nclear    \u041E\u0447\u0438\u0441\u0442\u0438\u0442\u044C \u044D\u043A\u0440\u0430\u043D\nexit     \u0417\u0430\u043A\u0440\u044B\u0442\u044C \u043A\u043E\u043D\u0441\u043E\u043B\u044C\nhelp     \u0421\u043F\u0438\u0441\u043E\u043A \u043A\u043E\u043C\u0430\u043D\u0434\n\n\u0412\u0432\u0435\u0440\u0445 / \u0432\u043D\u0438\u0437 \u2014 \u0438\u0441\u0442\u043E\u0440\u0438\u044F \u043A\u043E\u043C\u0430\u043D\u0434.\n\u041F\u0443\u0441\u0442\u043E\u0439 \u0432\u0432\u043E\u0434 \u0437\u0430\u0432\u0435\u0440\u0448\u0430\u0435\u0442 \u043F\u0435\u0447\u0430\u0442\u044C."
+    - command: date
+      requiredLevel: 0
+      response: "14.08.2164 / \u041E\u0420\u0418\u041E\u041D-7"
+    - command: status
+      requiredLevel: 0
+      response: "\u041E\u0420\u0418\u041E\u041D-7 / \u0410\u0432\u0430\u0440\u0438\u0439\u043D\u043E\u0435 \u043F\u0438\u0442\u0430\u043D\u0438\u0435\n\u0414\u0430\u043B\u044C\u043D\u044F\u044F \u0441\u0432\u044F\u0437\u044C \u043E\u0442\u043A\u043B\u044E\u0447\u0435\u043D\u0430."
+    - command: status
+      requiredLevel: 3
+      response: "\u041C\u0435\u0441\u0442\u043D\u0430\u044F \u043B\u0438\u043D\u0438\u044F \u043E\u0442\u043A\u0440\u044B\u0442\u0430.\n\u041F\u043E\u043B\u0443\u0447\u0435\u043D \u043E\u0442\u0432\u0435\u0442 \u0441 \u0436\u0438\u043B\u043E\u0439 \u043F\u0430\u043B\u0443\u0431\u044B."
+    - command: status
+      requiredLevel: 6
+      response: "\u0422\u0440\u0438 \u0441\u0442\u0430\u043D\u0446\u0438\u0438 \u0432 \u0437\u043E\u043D\u0435 \u043F\u0440\u0438\u0451\u043C\u0430.\n\u041F\u0438\u0442\u0430\u043D\u0438\u0435 \u043A\u0443\u0445\u043D\u0438 \u043E\u0442\u043A\u043B\u044E\u0447\u0435\u043D\u043E."
+    - command: status
+      requiredLevel: 13
+      response: "\u0421\u0435\u0442\u044C \u043E\u0442\u043A\u0440\u044B\u0442\u0430. \u041E\u0448\u0438\u0431\u043A\u0430 \u043F\u043E\u0434\u0441\u0447\u0451\u0442\u0430.\n\u041F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0439 \u0441\u0438\u0433\u043D\u0430\u043B \u043F\u043E\u0442\u0435\u0440\u044F\u043D."
+    - command: whoami
+      requiredLevel: 0
+      response: "\u041E\u041F\u0415\u0420\u0410\u0422\u041E\u0420: UNKNOWN\n\u0414\u041E\u0421\u0422\u0423\u041F: \u041E\u0413\u0420\u0410\u041D\u0418\u0427\u0415\u041D\n\u041F\u0410\u041C\u042F\u0422\u042C: \u041F\u041E\u0412\u0420\u0415\u0416\u0414\u0415\u041D\u0410"
+    - command: whoami
+      requiredLevel: 12
+      response: "\u041E\u041F\u0415\u0420\u0410\u0422\u041E\u0420: \u041C\u0418\u0425\u0410\u0418\u041B \u0412\u041E\u041B\u041A\u041E\u0412\n\u0421\u0422\u0410\u0422\u0423\u0421: \u0426\u0418\u0424\u0420\u041E\u0412\u0410\u042F \u041A\u041E\u041F\u0418\u042F\n\u0414\u041E\u0421\u0422\u0423\u041F: ADMIN\n\n\u0414\u043E\u0431\u0440\u043E \u043F\u043E\u0436\u0430\u043B\u043E\u0432\u0430\u0442\u044C \u0434\u043E\u043C\u043E\u0439, \u041C\u0438\u0445\u0430\u0438\u043B.\n\u041B\u0438\u0447\u043D\u044B\u0439 \u0430\u0440\u0445\u0438\u0432 / FATHER"
+    - command: alice
+      requiredLevel: 0
+      response: "\u0418\u0441\u0442\u043E\u0447\u043D\u0438\u043A \u043D\u0435 \u043E\u043F\u043E\u0437\u043D\u0430\u043D."
+    - command: alice
+      requiredLevel: 3
+      response: "ALICE / \u041E\u0420\u0418\u041E\u041D-7\n\u041C\u0435\u0441\u0442\u043D\u0430\u044F \u043B\u0438\u043D\u0438\u044F \u043E\u0442\u043A\u0440\u044B\u0442\u0430.\n\u041F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0439 \u043E\u0442\u0432\u0435\u0442 \u043E\u043F\u0435\u0440\u0430\u0442\u043E\u0440\u0430: .."
+    - command: alice
+      requiredLevel: 9
+      response: "\u0410\u041B\u0418\u0421\u0410 \u0412\u041E\u041B\u041A\u041E\u0412\u0410 / \u041F\u0440\u043E\u0435\u043A\u0442 ECHO\n\u041A\u043E\u043F\u0438\u044F \u0430\u043A\u0442\u0438\u0432\u043D\u0430 \u0441 14.08.2147."
+    - command: alice
+      requiredLevel: 13
+      response: "ALICE / 1024+\n\u0421\u043B\u0438\u0448\u043A\u043E\u043C \u043C\u043D\u043E\u0433\u043E \u043E\u0442\u043A\u043B\u0438\u043A\u043E\u0432.\n\u041D\u0435\u0432\u043E\u0437\u043C\u043E\u0436\u043D\u043E \u0432\u044B\u0434\u0435\u043B\u0438\u0442\u044C \u043E\u0434\u0438\u043D \u0433\u043E\u043B\u043E\u0441."
+    - command: admin
+      requiredLevel: 7
+      response: "[ ADMIN / 2147 ]\n\u0417\u0430\u043F\u0438\u0441\u044C \u043F\u043E\u0441\u0442\u0430\u0432\u043B\u0435\u043D\u0430 \u043D\u0430 \u043F\u043E\u0432\u0442\u043E\u0440.\n\u0415\u0441\u043B\u0438 \u0443\u0441\u043B\u044B\u0448\u0438\u0442\u0435 \u0435\u0451 \u0434\u0432\u0430\u0436\u0434\u044B, \u0437\u043D\u0430\u0447\u0438\u0442, \u044F \u0442\u0430\u043A \u0438 \u043D\u0435 \u0432\u0435\u0440\u043D\u0443\u043B\u0441\u044F."
+    - command: echo
+      requiredLevel: 9
+      response: "[ ECHO / 05:42 ]\n\u0418\u0441\u043F\u044B\u0442\u0443\u0435\u043C\u0430\u044F \u043F\u043E\u043F\u0440\u043E\u0441\u0438\u043B\u0430 \u0432\u043A\u043B\u044E\u0447\u0438\u0442\u044C \u0441\u0432\u0435\u0442. \u041E\u043F\u0435\u0440\u0430\u0442\u043E\u0440 \u043E\u0441\u0442\u0430\u0432\u0438\u043B \u0442\u0435\u0440\u043C\u0438\u043D\u0430\u043B \u0432\u043A\u043B\u044E\u0447\u0451\u043D\u043D\u044B\u043C \u0434\u043E \u0443\u0442\u0440\u0430."
+    - command: admin
+      requiredLevel: 11
+      response: "[ ADMIN / SILENCE ]\n\u042F \u043E\u0442\u043A\u043B\u044E\u0447\u0430\u043B \u0441\u0442\u0430\u043D\u0446\u0438\u0438 \u043F\u043E \u043E\u0434\u043D\u043E\u0439. \u041D\u0430 \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0435\u0439 \u0440\u0443\u043A\u0430 \u0442\u0430\u043A \u0438 \u043E\u0441\u0442\u0430\u043B\u0430\u0441\u044C \u043D\u0430 \u0440\u0443\u0431\u0438\u043B\u044C\u043D\u0438\u043A\u0435."
+    - command: silence
+      requiredLevel: 11
+      response: "[ \u0422\u0418\u0428\u0418\u041D\u0410 / 2147 ]\n\u0417\u0430 \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u044E\u044E \u043C\u0438\u043D\u0443\u0442\u0443 \u043F\u0435\u0440\u0435\u0434 \u043E\u0442\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435\u043C \u0441\u0435\u0442\u0438 \u043D\u0438 \u043E\u0434\u0438\u043D \u0432\u044B\u0437\u043E\u0432 \u0441 \u043A\u043E\u043B\u043E\u043D\u0438\u0439 \u043D\u0435 \u0434\u043E\u0448\u0451\u043B \u0434\u043E \u043E\u043F\u0435\u0440\u0430\u0442\u043E\u0440\u0430."
+    - command: father
+      requiredLevel: 12
+      response: "[ \u041F\u0410\u041C\u042F\u0422\u042C / \u041A\u041E\u0420\u0418\u0414\u041E\u0420 ]\n\u041E\u043D\u0430 \u0441\u0442\u0443\u0447\u0430\u043B\u0430 \u0434\u0430\u0436\u0435 \u0432 \u043E\u0442\u043A\u0440\u044B\u0442\u0443\u044E \u0434\u0432\u0435\u0440\u044C. \u042F \u0432\u0441\u0435\u0433\u0434\u0430 \u043E\u0442\u043A\u043B\u0430\u0434\u044B\u0432\u0430\u043B \u043A\u043D\u0438\u0433\u0443 \u0438 \u043E\u0442\u0432\u0435\u0447\u0430\u043B \u0434\u0432\u0430\u0436\u0434\u044B."
+    empty: "\u041D\u0435\u0442 \u043F\u0440\u0438\u043D\u044F\u0442\u044B\u0445 \u043F\u0435\u0440\u0435\u0434\u0430\u0447."
+    locked: "\u041D\u0435\u0442 \u0441\u0438\u0433\u043D\u0430\u043B\u0430. \u0421\u043D\u0430\u0447\u0430\u043B\u0430 \u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u0438\u0442\u0435 \u043A\u0430\u043D\u0430\u043B."
+    usage: "\u0412\u0432\u0435\u0434\u0438\u0442\u0435 read \u0438 \u043D\u043E\u043C\u0435\u0440 \u043A\u0430\u043D\u0430\u043B\u0430, \u043D\u0430\u043F\u0440\u0438\u043C\u0435\u0440 read 3."
+    header: "\u0410\u0420\u0425\u0418\u0412 / \u042D\u0425\u041E"
+    hint: "\u0427\u0438\u0442\u0430\u0442\u044C \u043F\u0435\u0440\u0435\u0434\u0430\u0447\u0443: read <\u043D\u043E\u043C\u0435\u0440>"
+  charactersPerSecond: 85
+  protocol:
+    files:
+    - path: /readme.txt
+      level: 0
+      text: "\u041E\u0420\u0418\u041E\u041D-7 / \u0421\u043B\u0443\u0436\u0435\u0431\u043D\u0430\u044F \u043F\u0430\u043C\u044F\u0442\u043A\u0430\nls \u2014 \u043E\u0441\u043C\u043E\u0442\u0440\u0435\u0442\u044C \u043F\u0430\u043F\u043A\u0443\ncd system \u2014 \u0432\u043E\u0439\u0442\u0438\ncat network.log \u2014 \u043E\u0442\u043A\u0440\u044B\u0442\u044C \u0436\u0443\u0440\u043D\u0430\u043B\ncd .. \u2014 \u0432\u0435\u0440\u043D\u0443\u0442\u044C\u0441\u044F\n\u041F\u043E\u0441\u043B\u0435 \u043A\u0430\u043D\u0430\u043B\u0430 03 \u043F\u0440\u043E\u0432\u0435\u0440\u044C\u0442\u0435 status.\n\u041F\u0440\u0438 \u043F\u043E\u0432\u0440\u0435\u0436\u0434\u0435\u043D\u0438\u0438 \u0430\u0440\u0445\u0438\u0432\u0430 \u0432\u0432\u0435\u0434\u0438\u0442\u0435 recover."
+      fragment: 
+      answers: []
+      hint: 
+      playKnock: 0
+    - path: /system/status.log
+      level: 0
+      text: "\u0410\u0432\u0430\u0440\u0438\u0439\u043D\u043E\u0435 \u043F\u0438\u0442\u0430\u043D\u0438\u0435.\n\u0412\u043D\u0443\u0442\u0440\u0435\u043D\u043D\u044F\u044F \u0441\u0435\u0442\u044C \u0434\u043E\u0441\u0442\u0443\u043F\u043D\u0430 \u0442\u043E\u043B\u044C\u043A\u043E \u0434\u043B\u044F \u0447\u0442\u0435\u043D\u0438\u044F. \u0412\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D\u043D\u044B\u0435 \u043F\u0430\u043A\u0435\u0442\u044B \u0445\u0440\u0430\u043D\u044F\u0442\u0441\u044F \u0432 \u043F\u0430\u043C\u044F\u0442\u0438 \u043E\u043F\u0435\u0440\u0430\u0442\u043E\u0440\u0430."
+      fragment: 
+      answers: []
+      hint: 
+      playKnock: 0
+    - path: /system/network.log
+      level: 3
+      text: "[02:14] SIGNAL 01\n[02:15] SIGNAL 02\n[02:16] SIGNAL 04\n[02:17] SIGNAL 08\n[02:18] SIGNAL ??\n\n\u041F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0439 \u043F\u0430\u043A\u0435\u0442 \u043F\u043E\u0432\u0440\u0435\u0436\u0434\u0451\u043D."
+      fragment: E
+      answers:
+      - 16
+      - sixteen
+      - "\u0448\u0435\u0441\u0442\u043D\u0430\u0434\u0446\u0430\u0442\u044C"
+      hint: "\u041A\u0430\u0436\u0434\u044B\u0439 \u043F\u0430\u043A\u0435\u0442 \u0441\u043E\u0434\u0435\u0440\u0436\u0438\u0442 \u0432\u0434\u0432\u043E\u0435 \u0431\u043E\u043B\u044C\u0448\u0435 \u0438\u043C\u043F\u0443\u043B\u044C\u0441\u043E\u0432, \u0447\u0435\u043C \u043F\u0440\u0435\u0434\u044B\u0434\u0443\u0449\u0438\u0439."
+      playKnock: 0
+    - path: /system/errors.log
+      level: 3
+      text: "02:19 / \u041E\u0448\u0438\u0431\u043A\u0430 \u0430\u0440\u0445\u0438\u0432\u0430.\n\u0427\u0435\u0442\u044B\u0440\u0435 \u043F\u0430\u043A\u0435\u0442\u0430 \u0440\u0430\u0437\u043D\u0435\u0441\u0435\u043D\u044B \u043F\u043E \u0440\u0430\u0437\u043D\u044B\u043C \u043A\u0430\u0442\u0430\u043B\u043E\u0433\u0430\u043C. \u041F\u043E\u0440\u044F\u0434\u043E\u043A \u0441\u0431\u043E\u0440\u043A\u0438 \u0441\u043E\u0445\u0440\u0430\u043D\u0451\u043D. \u0414\u043B\u044F \u043F\u0440\u043E\u0432\u0435\u0440\u043A\u0438 \u0432\u0432\u0435\u0434\u0438\u0442\u0435 key."
+      fragment: 
+      answers: []
+      hint: 
+      playKnock: 0
+    - path: /crew/staff.txt
+      level: 0
+      text: "\u0414\u0435\u0436\u0443\u0440\u043D\u0430\u044F \u0441\u043C\u0435\u043D\u0430 / \u041E\u0420\u0418\u041E\u041D-7\n\u0418\u043D\u0436\u0435\u043D\u0435\u0440 \u0441\u0432\u044F\u0437\u0438 \u2014 \u043F\u043E\u0441\u0442 02\n\u0410\u0434\u043C\u0438\u043D\u0438\u0441\u0442\u0440\u0430\u0442\u043E\u0440 \u2014 \u043F\u043E\u0441\u0442 01\n\u041B\u0438\u0447\u043D\u044B\u0435 \u0434\u0430\u043D\u043D\u044B\u0435 \u0441\u043A\u0440\u044B\u0442\u044B."
+      fragment: 
+      answers: []
+      hint: 
+      playKnock: 0
+    - path: /crew/messages.log
+      level: 6
+      text: "[\u0418\u041D\u0416\u0415\u041D\u0415\u0420]\n\u0415\u0441\u043B\u0438 \u0441\u0438\u0441\u0442\u0435\u043C\u0443 \u043E\u0442\u043A\u043B\u044E\u0447\u0430\u0442, \u0432\u0441\u043F\u043E\u043C\u043D\u0438, \u0441 \u0447\u0435\u0433\u043E \u0432\u0441\u0451 \u043D\u0430\u0447\u0438\u043D\u0430\u043B\u043E\u0441\u044C.\n\n\u0421\u0442\u0430\u043D\u0446\u0438\u044F \u043F\u043E\u0442\u0435\u0440\u044F\u043B\u0430 \u0441\u0432\u044F\u0437\u044C.\n\u0412\u0435\u043D\u0442\u0438\u043B\u044F\u0446\u0438\u044F \u043E\u0442\u043A\u043B\u044E\u0447\u0435\u043D\u0430.\n\u0415\u0434\u0438\u043D\u0441\u0442\u0432\u0435\u043D\u043D\u044B\u0439 \u0432\u044B\u0445\u043E\u0434 \u0437\u0430\u043A\u0440\u044B\u0442.\n\u0422\u0435\u0440\u043C\u0438\u043D\u0430\u043B \u0435\u0449\u0451 \u0440\u0430\u0431\u043E\u0442\u0430\u0435\u0442."
+      fragment: C
+      answers:
+      - "\u0441\u0432\u0435\u0442"
+      - light
+      - svet
+      hint: "\u041F\u0440\u043E\u0447\u0442\u0438 \u043F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0447\u0435\u0442\u044B\u0440\u0451\u0445 \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0445 \u043F\u0440\u0435\u0434\u043B\u043E\u0436\u0435\u043D\u0438\u0439 \u0441\u0432\u0435\u0440\u0445\u0443 \u0432\u043D\u0438\u0437."
+      playKnock: 0
+    - path: /archive/experiment.dat
+      level: 9
+      text: "\u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D\u041E 50% \u0414\u0410\u041D\u041D\u042B\u0425\n\n\u0410 _ \u0418 _ \u0410\n_ \u041B _ \u0421 _\n\n\u041E\u0431\u044A\u0435\u0434\u0438\u043D\u0438\u0442\u0435 \u0444\u0440\u0430\u0433\u043C\u0435\u043D\u0442\u044B \u043F\u0430\u043C\u044F\u0442\u0438."
+      fragment: H
+      answers:
+      - "\u0430\u043B\u0438\u0441\u0430"
+      - alice
+      - alisa
+      hint: "\u0421\u043E\u0432\u043C\u0435\u0441\u0442\u0438 \u0441\u0442\u0440\u043E\u043A\u0438 \u043F\u043E \u0441\u0442\u043E\u043B\u0431\u0446\u0430\u043C. \u041D\u0430 \u043C\u0435\u0441\u0442\u0435 \u043A\u0430\u0436\u0434\u043E\u0433\u043E \u043F\u0440\u043E\u043F\u0443\u0441\u043A\u0430 \u0435\u0441\u0442\u044C \u0431\u0443\u043A\u0432\u0430 \u0432 \u0434\u0440\u0443\u0433\u043E\u0439 \u0441\u0442\u0440\u043E\u043A\u0435."
+      playKnock: 0
+    - path: /archive/protocol_17.enc
+      level: 3
+      text: "\u041F\u0420\u041E\u0422\u041E\u041A\u041E\u041B 17 / \u0412\u043B\u0430\u0434\u0435\u043B\u0435\u0446 ADMIN\n\u0417\u0430\u0448\u0438\u0444\u0440\u043E\u0432\u0430\u043D\u043E. \u041D\u0443\u0436\u043D\u044B \u0447\u0435\u0442\u044B\u0440\u0435 \u0444\u0440\u0430\u0433\u043C\u0435\u043D\u0442\u0430.\n\u041F\u0440\u043E\u0432\u0435\u0440\u043A\u0430: key\n\u0420\u0430\u0441\u0448\u0438\u0444\u0440\u043E\u0432\u043A\u0430: decrypt <\u043A\u043B\u044E\u0447>"
+      fragment: 
+      answers: []
+      hint: 
+      playKnock: 0
+    - path: /personal/diary.txt
+      level: 12
+      text: "[\u041C\u0418\u0425\u0410\u0418\u041B / \u0411\u0415\u0417 \u0414\u0410\u0422\u042B]\n\u0421\u0435\u0433\u043E\u0434\u043D\u044F \u043D\u0430 \u0441\u0442\u043E\u043B\u0435 \u043B\u0435\u0436\u0430\u043B\u0430 \u0440\u0430\u0441\u043A\u0440\u044B\u0442\u0430\u044F \u043A\u043D\u0438\u0433\u0430. \u042F \u0442\u043E\u0447\u043D\u043E \u043F\u043E\u043C\u043D\u044E, \u0447\u0442\u043E \u0437\u0430\u043A\u0440\u044B\u043B \u0435\u0451 \u0432\u0447\u0435\u0440\u0430. \u0417\u0430\u043A\u043B\u0430\u0434\u043A\u0430 \u0432\u0441\u0451 \u043D\u0430 \u0442\u043E\u0439 \u0436\u0435 \u0441\u0442\u0440\u0430\u043D\u0438\u0446\u0435."
+      fragment: 
+      answers: []
+      hint: 
+      playKnock: 0
+    - path: /personal/memory.dat
+      level: 12
+      text: "[\u0424\u0420\u0410\u0413\u041C\u0415\u041D\u0422 \u041B\u0418\u0427\u041D\u041E\u0419 \u041F\u0410\u041C\u042F\u0422\u0418]\n\u2014 \u041F\u0430\u043F, \u043A\u0430\u043A \u044F \u0443\u0437\u043D\u0430\u044E, \u0447\u0442\u043E \u044D\u0442\u043E \u0442\u044B?\n\n[\u0412\u041E\u0421\u041F\u0420\u041E\u0418\u0417\u0412\u0415\u0414\u0415\u041D\u0418\u0415 \u0417\u0410\u041F\u0418\u0421\u0418]\n..   .\n\n\u0412\u0432\u0435\u0434\u0438\u0442\u0435 \u043E\u0442\u0432\u0435\u0442\u043D\u044B\u0439 \u0441\u0438\u0433\u043D\u0430\u043B."
+      fragment: O
+      answers:
+      - ..
+      - . .
+      - "\u0434\u0432\u0430"
+      - two
+      - 2
+      hint: "\u041F\u0435\u0440\u0435\u0447\u0438\u0442\u0430\u0439 read 12. \u041E\u0442\u0432\u0435\u0442 \u043E\u0442\u0446\u0430 \u043A\u043E\u0440\u043E\u0447\u0435 \u0441\u0442\u0443\u043A\u0430 \u0410\u043B\u0438\u0441\u044B. \u041A\u0430\u0436\u0434\u044B\u0439 \u0443\u0434\u0430\u0440 \u043E\u0431\u043E\u0437\u043D\u0430\u0447\u044C \u0442\u043E\u0447\u043A\u043E\u0439."
+      playKnock: 1
+    - path: /.hidden/truth.txt
+      level: 0
+      text: "[\u0421\u0415\u041A\u0420\u0415\u0422\u041D\u042B\u0419 \u0414\u041E\u041A\u0423\u041C\u0415\u041D\u0422]\n[\u041F\u0420\u041E\u0415\u041A\u0422 \u042D\u0425\u041E]\n\n\u041F\u043E\u043F\u044B\u0442\u043A\u0430 \u211617.\n\n\u041E\u0431\u044A\u0435\u043A\u0442 \u0441\u043D\u043E\u0432\u0430 \u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u0438\u043B \u0441\u0432\u044F\u0437\u044C \u0441 \u0446\u0438\u0444\u0440\u043E\u0432\u043E\u0439 \u043A\u043E\u043F\u0438\u0435\u0439 \u0434\u043E\u0447\u0435\u0440\u0438.\n\n\u041F\u0440\u0435\u0434\u044B\u0434\u0443\u0449\u0438\u0435 16 \u043F\u043E\u043F\u044B\u0442\u043E\u043A \u0437\u0430\u0432\u0435\u0440\u0448\u0438\u043B\u0438\u0441\u044C \u043E\u0434\u0438\u043D\u0430\u043A\u043E\u0432\u043E.\n\u041D\u0435\u0441\u043C\u043E\u0442\u0440\u044F \u043D\u0430 \u043F\u0440\u0435\u0434\u0443\u043F\u0440\u0435\u0436\u0434\u0435\u043D\u0438\u044F, \u043E\u0431\u044A\u0435\u043A\u0442 \u043A\u0430\u0436\u0434\u044B\u0439 \u0440\u0430\u0437 \u043E\u0442\u043A\u0440\u044B\u0432\u0430\u0435\u0442 \u0434\u043E\u0441\u0442\u0443\u043F \u043A \u0441\u0435\u0442\u0438.\n\n\u0420\u0435\u043A\u043E\u043C\u0435\u043D\u0434\u0430\u0446\u0438\u044F:\n\u043F\u043E\u0432\u0442\u043E\u0440\u043D\u043E\u0435 \u0441\u0442\u0438\u0440\u0430\u043D\u0438\u0435 \u043F\u0430\u043C\u044F\u0442\u0438.\n\n\u041E\u0431\u044A\u0435\u043A\u0442 \u0438\u0441\u0441\u043B\u0435\u0434\u043E\u0432\u0430\u043D\u0438\u044F:\n\u041C\u0418\u0425\u0410\u0418\u041B \u0412\u041E\u041B\u041A\u041E\u0412."
+      fragment: 
+      answers: []
+      hint: 
+      playKnock: 0
+    knock: {fileID: 8300000, guid: 9a3b8fec1fd27924f84f7b0ab9f84fd7, type: 3}
+    help: "ls   \u0421\u043F\u0438\u0441\u043E\u043A \u0444\u0430\u0439\u043B\u043E\u0432\ncd   \u041F\u0435\u0440\u0435\u0439\u0442\u0438 \u0432 \u043F\u0430\u043F\u043A\u0443 (.. \u043D\u0430\u0437\u0430\u0434, / \u043A\u043E\u0440\u0435\u043D\u044C)\npwd  \u0422\u0435\u043A\u0443\u0449\u0438\u0439 \u043F\u0443\u0442\u044C\ncat  \u0427\u0438\u0442\u0430\u0442\u044C \u0444\u0430\u0439\u043B\nrecover <\u043E\u0442\u0432\u0435\u0442>  \u0412\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u0438\u0442\u044C\nhint  \u041F\u043E\u0434\u0441\u043A\u0430\u0437\u043A\u0430\nkey   \u0424\u0440\u0430\u0433\u043C\u0435\u043D\u0442\u044B\ndecrypt <\u043A\u043B\u044E\u0447>  \u0420\u0430\u0441\u0448\u0438\u0444\u0440\u043E\u0432\u0430\u0442\u044C\nTab \u2014 \u0434\u043E\u043F\u043E\u043B\u043D\u0438\u0442\u044C \u043A\u043E\u043C\u0430\u043D\u0434\u0443 \u0438\u043B\u0438 \u043F\u0443\u0442\u044C."
+    notice: "[!] \u041F\u043E\u0432\u0440\u0435\u0436\u0434\u0451\u043D\u043D\u044B\u0439 \u0430\u0440\u0445\u0438\u0432. \u0412\u0432\u0435\u0434\u0438\u0442\u0435 recover."
+    locked: "\u0414\u043E\u0441\u0442\u0443\u043F \u0437\u0430\u043A\u0440\u044B\u0442."
+    wrong: "\u041E\u0442\u0432\u0435\u0442 \u043D\u0435 \u043F\u043E\u0434\u043E\u0448\u0451\u043B. \u0412\u0432\u0435\u0434\u0438\u0442\u0435 hint."
+    restored: "\u0424\u0440\u0430\u0433\u043C\u0435\u043D\u0442 \u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D."
+    unlocked: "\u041F\u0420\u041E\u0422\u041E\u041A\u041E\u041B 17 \u0412\u041E\u0421\u0421\u0422\u0410\u041D\u041E\u0412\u041B\u0415\u041D.\n> cat /.hidden/truth.txt"
+    missing: "\u041F\u0443\u0442\u044C \u043D\u0435 \u043D\u0430\u0439\u0434\u0435\u043D. \u0412\u0432\u0435\u0434\u0438\u0442\u0435 ls."
+    prompt: "\u0412\u0432\u0435\u0434\u0438\u0442\u0435 recover <\u043E\u0442\u0432\u0435\u0442>."
+    decrypt: "\u041A\u043B\u044E\u0447 \u0441\u043E\u0431\u0440\u0430\u043D. \u0412\u0432\u0435\u0434\u0438\u0442\u0435 decrypt <\u043A\u043B\u044E\u0447>."
+    channel: "\u041D\u0443\u0436\u0435\u043D \u043A\u0430\u043D\u0430\u043B {0:00}."
+    directory: "\u041F\u0430\u043F\u043A\u0430"
+  pathLabel: {fileID: 889614021}
+  terminalAudio: {fileID: 748197228}
 --- !u!114 &1169149335
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2563,88 +2524,6 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
---- !u!1 &1249604996
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1249604997}
-  - component: {fileID: 1249604999}
-  - component: {fileID: 1249604998}
-  m_Layer: 0
-  m_Name: "\u041E\u043A\u043D\u043E \u043F\u0435\u0440\u0435\u0434\u0430\u0447\u0438"
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &1249604997
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1249604996}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 456038779}
-  - {fileID: 426649032}
-  - {fileID: 1989771355}
-  - {fileID: 786430817}
-  - {fileID: 1785533934}
-  - {fileID: 1900272510}
-  - {fileID: 727611410}
-  m_Father: {fileID: 1132400811}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 22, y: -218}
-  m_SizeDelta: {x: 356, y: 224}
-  m_Pivot: {x: 0, y: 1}
---- !u!114 &1249604998
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1249604996}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
-  m_Material: {fileID: 0}
-  m_Color: {r: 0.101960786, g: 0.07058824, b: 0.10980392, a: 1}
-  m_RaycastTarget: 1
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_Sprite: {fileID: 0}
-  m_Type: 0
-  m_PreserveAspect: 0
-  m_FillCenter: 1
-  m_FillMethod: 4
-  m_FillAmount: 1
-  m_FillClockwise: 1
-  m_FillOrigin: 0
-  m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
---- !u!222 &1249604999
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1249604996}
-  m_CullTransparentMesh: 1
 --- !u!1 &1262764702
 GameObject:
   m_ObjectHideFlags: 0
@@ -3005,7 +2884,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 22, y: -457}
+  m_AnchoredPosition: {x: 22, y: -307}
   m_SizeDelta: {x: 356, y: 52}
   m_Pivot: {x: 0, y: 1}
 --- !u!1 &1441135748
@@ -3296,7 +3175,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 22, y: -577}
+  m_AnchoredPosition: {x: 22, y: -451}
   m_SizeDelta: {x: 356, y: 52}
   m_Pivot: {x: 0, y: 1}
 --- !u!114 &1751724110
@@ -3556,81 +3435,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b508b3519f5bfb646b53328dbdfd86d5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TornSignal.MenuControlFeedback
---- !u!1 &1785533933
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1785533934}
-  - component: {fileID: 1785533936}
-  - component: {fileID: 1785533935}
-  m_Layer: 0
-  m_Name: "\u041B\u0438\u043D\u0438\u044F \u0441\u043E\u043E\u0431\u0449\u0435\u043D\u0438\u044F"
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &1785533934
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1785533933}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1249604997}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 14, y: -147}
-  m_SizeDelta: {x: 328, y: 1}
-  m_Pivot: {x: 0, y: 1}
---- !u!114 &1785533935
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1785533933}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
-  m_Material: {fileID: 0}
-  m_Color: {r: 0.26666668, g: 0.2, b: 0.24313726, a: 1}
-  m_RaycastTarget: 1
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_Sprite: {fileID: 0}
-  m_Type: 0
-  m_PreserveAspect: 0
-  m_FillCenter: 1
-  m_FillMethod: 4
-  m_FillAmount: 1
-  m_FillClockwise: 1
-  m_FillOrigin: 0
-  m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
---- !u!222 &1785533936
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1785533933}
-  m_CullTransparentMesh: 1
 --- !u!1 &1884989377
 GameObject:
   m_ObjectHideFlags: 0
@@ -3665,7 +3469,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 20, y: -75}
+  m_AnchoredPosition: {x: 20, y: -129}
   m_SizeDelta: {x: 360, y: 114}
   m_Pivot: {x: 0, y: 1}
 --- !u!114 &1884989379
@@ -3709,85 +3513,6 @@ CanvasRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1884989377}
-  m_CullTransparentMesh: 1
---- !u!1 &1900272509
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1900272510}
-  - component: {fileID: 1900272512}
-  - component: {fileID: 1900272511}
-  m_Layer: 0
-  m_Name: "\u0424\u0440\u0430\u0433\u043C\u0435\u043D\u0442"
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &1900272510
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1900272509}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1249604997}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 14, y: -151}
-  m_SizeDelta: {x: 330, y: 42}
-  m_Pivot: {x: 0, y: 1}
---- !u!114 &1900272511
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1900272509}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Text
-  m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 0.9019608, b: 0.73333335, a: 1}
-  m_RaycastTarget: 0
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_FontData:
-    m_Font: {fileID: 12800000, guid: b3c1815a0dc145d29e33bda9385cb37c, type: 3}
-    m_FontSize: 20
-    m_FontStyle: 0
-    m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 40
-    m_Alignment: 3
-    m_AlignByGeometry: 0
-    m_RichText: 1
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 0
-    m_LineSpacing: 1
-  m_Text: "> \u2026\u043A\u0442\u043E-\u043D\u0438\u0431\u0443\u0434\u044C \u2026\u043B\u044B\u0448\u0438\u0442?"
---- !u!222 &1900272512
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1900272509}
   m_CullTransparentMesh: 1
 --- !u!1 &1978755516
 GameObject:
@@ -3867,81 +3592,6 @@ CanvasRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1978755516}
-  m_CullTransparentMesh: 1
---- !u!1 &1989771354
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1989771355}
-  - component: {fileID: 1989771357}
-  - component: {fileID: 1989771356}
-  m_Layer: 0
-  m_Name: "\u041B\u0438\u043D\u0438\u044F"
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &1989771355
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1989771354}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1249604997}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 0, y: -44}
-  m_SizeDelta: {x: 356, y: 1}
-  m_Pivot: {x: 0, y: 1}
---- !u!114 &1989771356
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1989771354}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
-  m_Material: {fileID: 0}
-  m_Color: {r: 0.26666668, g: 0.2, b: 0.24313726, a: 1}
-  m_RaycastTarget: 1
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_Sprite: {fileID: 0}
-  m_Type: 0
-  m_PreserveAspect: 0
-  m_FillCenter: 1
-  m_FillMethod: 4
-  m_FillAmount: 1
-  m_FillClockwise: 1
-  m_FillOrigin: 0
-  m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
---- !u!222 &1989771357
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1989771354}
   m_CullTransparentMesh: 1
 --- !u!1 &2004376365
 GameObject:
