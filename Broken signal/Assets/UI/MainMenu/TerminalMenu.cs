@@ -27,6 +27,7 @@ namespace TornSignal
         {
             int index = Array.IndexOf(rows, row);
             if (index < 0 || Selected == index) return;
+            LevelMusic.Sound(AudioCue.Navigate);
             Selected = index;
             lightAt = Time.unscaledTime + switchSeconds;
             repaint = true;

@@ -31,6 +31,7 @@ namespace TornSignal
         bool lensReady;
 
         public IReadOnlyList<(Vector2Int from, Vector2Int to)> Segments => segments;
+        public int ReceivedCount => received;
         public SignalState State { get; private set; }
 
         internal SignalSimulation(char[,] snapshot, bool requireLens)

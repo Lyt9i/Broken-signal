@@ -10,7 +10,7 @@ namespace TornSignal
     [ExecuteAlways]
     public sealed class GameplayScreen : MonoBehaviour
     {
-        [SerializeField] LevelDefinition level;
+        [SerializeField, InspectorName("Данные уровня")] LevelDefinition level;
         [Header("Экран")]
         [SerializeField] Text title, counter, message, result, actionLabel;
         [System.Serializable]
@@ -23,14 +23,16 @@ namespace TornSignal
         [SerializeField] ToolButton[] tools;
         [SerializeField] Button erase, launch;
         [SerializeField] Button nextLevel;
-        [SerializeField] string nextScene;
+        [SerializeField] Text nextLabel;
+        [SerializeField] string channelsCaption = "Каналы >";
+        string nextScene;
         [Tooltip("Клетки по строкам, слева направо, сверху вниз.")]
         [SerializeField] BoardCell[] cells;
         [Header("Состояния передачи")]
         [SerializeField] string counterTemplate = "Символы  {used}     Эталон  {target}";
         [SerializeField] string ready = "Схема готова к проверке.";
         [SerializeField] string sending = "Импульс в пути…", lost = "Сигнал потерян. Исправьте маршрут.";
-        [SerializeField] string connected = "Связь восстановлена", repeat = "Повторить пинг", transmitting = "Передача…";
+        [SerializeField] string connected = "Связь восстановлена", repeat = "Повторить сигнал", transmitting = "Передача…";
         [SerializeField, Min(.01f)] float secondsPerStep = .11f;
 
         const int Size = SignalSimulation.Size;
@@ -48,6 +50,17 @@ namespace TornSignal
         void OnEnable()
         {
             if (!Application.IsPlaying(gameObject)) return;
+            if (!level)
+            {
+                Debug.LogWarning("Назначьте данные уровня в Inspector у MasterLevel.", this);
+                enabled = false;
+                return;
+            }
+            string sceneName = gameObject.scene.name;
+            bool numbered = sceneName.StartsWith("Level-", System.StringComparison.Ordinal);
+            nextScene = numbered && int.TryParse(sceneName.Substring(6), out int number) &&
+                Application.CanStreamedLevelBeLoaded($"Level-{number + 1}") ? $"Level-{number + 1}" : "LevelSelect";
+            if (nextScene == "LevelSelect" && nextLabel) nextLabel.text = channelsCaption;
             session ??= new LevelSession(level.rows, level.tools, level.requireChargedLens);
             selected = -1;
             ClearTrace();
@@ -131,11 +144,18 @@ namespace TornSignal
         }
 
         void Erase() => Put('.');
-        public void OpenChannels() => SceneManager.LoadScene("LevelSelect");
+        public void OpenChannels()
+        {
+            LevelMusic.Sound(AudioCue.Back);
+            SceneManager.LoadScene("LevelSelect");
+        }
         public void OpenNextLevel()
         {
             if (!running && signal?.State == SignalState.Received && !string.IsNullOrEmpty(nextScene))
+            {
+                LevelMusic.Sound(AudioCue.Confirm);
                 SceneManager.LoadScene(nextScene);
+            }
         }
         void Launch()
         {
@@ -143,10 +163,12 @@ namespace TornSignal
             if (session.Ports == 1)
             {
                 ClearTrace();
+                LevelMusic.Sound(AudioCue.Error);
                 message.text = "Для запуска нужен второй порт 1.";
                 Refresh();
                 return;
             }
+            LevelMusic.Sound(AudioCue.Launch);
             StartCoroutine(Transmit());
         }
 
@@ -166,25 +188,39 @@ namespace TornSignal
         void OnTextInput(char symbol)
         {
             if (level.tools.IndexOf(symbol) >= 0) Put(symbol);
+            else if (!running && "/\\+()1!".IndexOf(symbol) >= 0) LevelMusic.Sound(AudioCue.Error);
         }
 
         void SelectCell(int index)
         {
             if (running || !session.Editable(index % Size, index / Size)) return;
+            LevelMusic.Sound(AudioCue.Cell);
             selected = index;
             Refresh();
         }
 
         void Put(char symbol)
         {
-            if (running || selected < 0) return;
+            if (running) return;
+            if (selected < 0)
+            {
+                LevelMusic.Sound(AudioCue.Error);
+                return;
+            }
             int x = selected % Size, y = selected / Size;
             if (symbol == '1' && session.Ports == 2 && session.At(x, y) != '1' && level.tools.Contains("1"))
             {
+                LevelMusic.Sound(AudioCue.Error);
                 message.text = "На поле уже есть два порта.";
                 return;
             }
-            if (!session.Place(x, y, symbol)) return;
+            char previous = session.At(x, y);
+            if (!session.Place(x, y, symbol))
+            {
+                LevelMusic.Sound(AudioCue.Error);
+                return;
+            }
+            LevelMusic.Sound(symbol == '.' ? AudioCue.Erase : previous == '.' ? AudioCue.Place : AudioCue.Replace);
             ClearTrace();
             message.text = ready;
             Refresh();
@@ -212,7 +248,9 @@ namespace TornSignal
             while (signal.State == SignalState.Moving)
             {
                 yield return delay;
+                int previousCount = signal.ReceivedCount;
                 signal.Step();
+                if (signal.ReceivedCount > previousCount) LevelMusic.Sound(AudioCue.Receiver);
                 foreach (var (from, to) in signal.Segments)
                 {
                     cells[from.y * Size + from.x].MarkTrace(to - from);
@@ -223,12 +261,17 @@ namespace TornSignal
             }
             if (signal.State == SignalState.Received)
             {
+                LevelMusic.Sound(AudioCue.Success);
                 int stars = StarRating.ForWin(session.Used, level.targetSymbols);
                 LevelProgress.Record(gameObject.scene.name, stars);
                 result.text = new string('*', stars) + new string('.', 3 - stars) + "   " + connected;
                 message.text = level.transmission;
             }
-            else message.text = lost;
+            else
+            {
+                LevelMusic.Sound(AudioCue.Lost);
+                message.text = lost;
+            }
             running = false;
             launch.interactable = true;
             Refresh();

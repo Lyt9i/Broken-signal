@@ -15,11 +15,23 @@ namespace TornSignal
         [SerializeField] ScrollRect historyScroll;
         [SerializeField] string unknownCommand = "Неизвестная команда";
 
-        void OnEnable() => input.onSubmit.AddListener(Submit);
-        void OnDisable() => input.onSubmit.RemoveListener(Submit);
+        void OnEnable()
+        {
+            input.onSubmit.AddListener(Submit);
+            input.onValueChanged.AddListener(Typing);
+        }
+
+        void OnDisable()
+        {
+            input.onSubmit.RemoveListener(Submit);
+            input.onValueChanged.RemoveListener(Typing);
+        }
+
+        void Typing(string value) => LevelMusic.Sound(AudioCue.Cell);
 
         public void Play()
         {
+            LevelMusic.Sound(AudioCue.Confirm);
             string first = null;
             for (int i = 0; i < SceneManager.sceneCountInBuildSettings; i++)
             {
@@ -31,9 +43,14 @@ namespace TornSignal
             SceneManager.LoadScene(first ?? "LevelSelect");
         }
 
-        public void Channels() => SceneManager.LoadScene("LevelSelect");
+        public void Channels()
+        {
+            LevelMusic.Sound(AudioCue.Confirm);
+            SceneManager.LoadScene("LevelSelect");
+        }
         public void OpenConsole()
         {
+            LevelMusic.Sound(AudioCue.Confirm);
             home.gameObject.SetActive(false);
             console.SetActive(true);
             StartCoroutine(FocusInput());
@@ -49,6 +66,7 @@ namespace TornSignal
 
         public void CloseConsole()
         {
+            LevelMusic.Sound(AudioCue.Back);
             console.SetActive(false);
             home.gameObject.SetActive(true);
             home.Focus();
@@ -64,6 +82,7 @@ namespace TornSignal
         void Submit(string value)
         {
             if (!console.activeInHierarchy) return;
+            LevelMusic.Sound(AudioCue.Confirm);
             string command = value.Trim();
             input.SetTextWithoutNotify("");
             if (command.Length > 0)

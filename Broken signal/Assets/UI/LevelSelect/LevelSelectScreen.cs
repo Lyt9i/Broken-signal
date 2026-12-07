@@ -35,7 +35,11 @@ namespace TornSignal
                 channel.stars.text = new string('*', best) + new string('.', 3 - best);
                 var row = channel.button.GetComponent<TerminalRow>();
                 row.SetCaption($"{i + 1:00}  {channel.level.title}");
-                clicks[i] = () => menu.Choose(row);
+                clicks[i] = () =>
+                {
+                    LevelMusic.Sound(AudioCue.Cell);
+                    menu.Choose(row);
+                };
                 channel.button.onClick.AddListener(clicks[i]);
             }
             open.onClick.AddListener(Open);
@@ -51,8 +55,17 @@ namespace TornSignal
             if (open) open.onClick.RemoveListener(Open);
         }
 
-        public void Open() => SceneManager.LoadScene(channels[menu.Selected].sceneName);
-        public void Back() => SceneManager.LoadScene("MainMenu");
+        public void Open()
+        {
+            LevelMusic.Sound(AudioCue.Confirm);
+            SceneManager.LoadScene(channels[menu.Selected].sceneName);
+        }
+
+        public void Back()
+        {
+            LevelMusic.Sound(AudioCue.Back);
+            SceneManager.LoadScene("MainMenu");
+        }
 
         void Select(int index)
         {
