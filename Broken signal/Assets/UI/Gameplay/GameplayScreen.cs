@@ -45,6 +45,7 @@ namespace TornSignal
         Keyboard keyboard;
         InputAction eraseKey;
         string startCaption;
+        FirstLevelTutorial tutorial;
         bool running;
 
         UnityAction[] cellClicks, toolClicks;
@@ -94,6 +95,8 @@ namespace TornSignal
             eraseKey.AddBinding("<Keyboard>/delete");
             eraseKey.performed += OnEraseKey;
             eraseKey.Enable();
+            tutorial = GetComponent<FirstLevelTutorial>();
+            if (tutorial) tutorial.Begin(level.hint);
             Refresh();
         }
 
@@ -269,9 +272,10 @@ namespace TornSignal
                 LevelProgress.Record(gameObject.scene.name, stars);
                 result.text = new string('*', stars) + new string('.', 3 - stars) + "   " + connected;
                 message.text = level.transmission;
+                float delayBeforeStory = tutorial ? tutorial.Win(session.Used,level.targetSymbols) : .65f;
                 if (panel && level.pages?.Length > 0)
                 {
-                    yield return new WaitForSecondsRealtime(.65f);
+                    yield return new WaitForSecondsRealtime(delayBeforeStory);
                     panel.Show(level.pages, stars, this);
                 }
             }
@@ -287,6 +291,7 @@ namespace TornSignal
 
         void Refresh()
         {
+            if (tutorial) tutorial.Guide(session, selected, running, signal != null && signal.State != SignalState.Received && signal.State != SignalState.Moving);
             bool canPlace = !running && selected >= 0;
             erase.interactable = canPlace;
             foreach (var tool in tools) tool.button.interactable = canPlace;
@@ -304,3 +309,4 @@ namespace TornSignal
         }
     }
 }
+
